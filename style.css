@@ -22,3 +22,4 @@
 .gate-center>*{position:relative;z-index:1}.gate-center .ornament{display:inline-block;font-size:clamp(3rem,6vw,5.5rem);text-shadow:0 0 24px #f4d49366;animation:gate-glow 3s ease-in-out infinite}
 .gate-center h1{letter-spacing:-.035em;text-shadow:0 3px 20px #130b17}.gate-center .gold-button{box-shadow:0 0 0 1px #f4d49344,0 8px 28px #0b071099}
 @keyframes gate-glow{50%{transform:scale(1.06);text-shadow:0 0 34px #f4d493aa}}
+.hero-video{image-rendering:auto;filter:none;transform:translateZ(0);backface-visibility:hidden}
