@@ -9,7 +9,7 @@
     const observer = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
       if (!isIntersecting) { target.pause(); return; }
       if (!target.src && target.dataset.src) target.src = target.dataset.src;
-      target.play().catch(() => {});
+      target.play().then(() => target.classList.add('ready')).catch(() => {});
     }), { threshold: 0.15 });
     document.querySelectorAll('.hero-video, .event-portrait video').forEach(video => observer.observe(video));
   };
